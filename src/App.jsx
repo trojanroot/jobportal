@@ -9,6 +9,7 @@ import Login from "./pages/login/Login";
 import Signup from "./pages/signup/Signup";
 import Apply from "./pages/apply/Apply";
 import UnderConstruction from "./pages/underConstruction/underConstruction";
+import Hospital from "./pages/Hospital/HospitalDepartment";
 
 function App() {
   return (
@@ -21,6 +22,7 @@ function App() {
           <Route path="/about" element={<About />} />
           <Route path="/careertip" element={<CareerTip />} />
           <Route path="/underconstruction" element={<UnderConstruction />} />
+          <Route path="/hospital" element={<Hospital />} />
           <Route path="/login" element={<Login />} />
           <Route path="/signup" element={<Signup />} />
           <Route path="/apply" element={<Apply />} />
