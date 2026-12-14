@@ -21,7 +21,7 @@ function Header() {
       <header>
         <div className="container">
           <div className="headerItems">
-            <div className="headerLogo">
+            <div className="headerLogo">  
               <img src={logo} alt="img" />
               <h4>Job Portal</h4>
             </div>
